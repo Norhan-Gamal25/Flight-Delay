@@ -1,0 +1,5 @@
+flight_date,carrier,origin,dest,dep_hour,distance,arr_delay,cancelled,carrier_delay,weather_delay
+2026-06-12,MS,CAI,LHR,9,2180,14,0,14,0
+2026-06-12,EK,DXB,CAI,14,1501,-5,0,0,0
+2026-06-13,BA,LHR,JFK,11,3451,48,0,12,36
+2026-06-13,LH,FRA,CAI,22,1822,,1,0,0
